@@ -72,7 +72,8 @@ export default function AboutUsPage() {
                 <Card className="p-6">
                   <h3 className="text-xl font-semibold mb-2">Integrity</h3>
                   <p className="text-muted-foreground">
-                    We operate with transparency, honesty, and a commitment to doing what's right.
+                    We operate with transparency, honesty, and a commitment to doing what&apos;s
+                    right.
                   </p>
                 </Card>
               </div>
@@ -81,8 +82,8 @@ export default function AboutUsPage() {
             <section className="text-center">
               <h2 className="text-3xl font-semibold mb-4">Join Us</h2>
               <p className="text-muted-foreground mb-6">
-                Whether you're a healthcare facility looking for staff or a nurse seeking
-                opportunities, we'd love to have you as part of the CompassionCare community.
+                Whether you&apos;re a healthcare facility looking for staff or a nurse seeking
+                opportunities, we&apos;d love to have you as part of the CompassionCare community.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link href={routes.workWithUs}>

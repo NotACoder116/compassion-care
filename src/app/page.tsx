@@ -347,9 +347,9 @@ export default function HomePage() {
                   <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.996 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.984zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
                 </svg>
                 <p className="text-muted-foreground italic">
-                  "CompassionCare provided us with an amazing nurse within hours. The platform was
-                  incredibly easy to use, and the nurse was professional and integrated seamlessly
-                  with our team."
+                  &ldquo;CompassionCare provided us with an amazing nurse within hours. The platform
+                  was incredibly easy to use, and the nurse was professional and integrated
+                  seamlessly with our team.&rdquo;
                 </p>
               </div>
               <div className="flex items-center space-x-3">
@@ -372,8 +372,9 @@ export default function HomePage() {
                   <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.996 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.984zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
                 </svg>
                 <p className="text-muted-foreground italic">
-                  "I love the flexibility. I can pick up shifts that work around my schedule, and
-                  the pay is competitive. The support team actually cares about the nurses."
+                  &ldquo;I love the flexibility. I can pick up shifts that work around my schedule,
+                  and the pay is competitive. The support team actually cares about the
+                  nurses.&rdquo;
                 </p>
               </div>
               <div className="flex items-center space-x-3">
